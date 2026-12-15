@@ -27,7 +27,7 @@ I build data pipelines and serverless, AI-powered systems that solve real busine
 
 ## ✍️ Writing
 
-Technical articles published on **AWS Builder Center**, with copies on dev.to.
+Technical articles published on **AWS Builder Center**.
 
 **Fondare: a receipt bot on AWS**
 

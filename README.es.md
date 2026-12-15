@@ -27,7 +27,7 @@ Construyo pipelines de datos y sistemas serverless con IA que resuelven problema
 
 ## ✍️ Artículos
 
-Artículos técnicos publicados en **AWS Builder Center**, con copia en dev.to. Están escritos en inglés.
+Artículos técnicos publicados en **AWS Builder Center**. Están escritos en inglés.
 
 **Fondare: un bot de comprobantes en AWS**
 
